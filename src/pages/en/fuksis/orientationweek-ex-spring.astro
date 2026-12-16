@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
-import timetable from '@src/assets/images/EX_orientaatio.png';
+import timetable from '@src/assets/images/KV-TammiOrientation.png';
 
 const description = 'The orientation week schedule for exchange students';
 ---
@@ -11,16 +11,13 @@ const description = 'The orientation week schedule for exchange students';
   heroHeight="short"
   description={description}
   lang="en"
-  slug="/en/fuksis/orientationweek-ex"
+  slug="/en/fuksis/orientationweek-ex-spring"
 >
   <h2 id="orientaatioviikon-aikataulu"></h2>
 
   <div class="image-container">
     <p>Orientation week is a hectic week with lots to do and explore!</p>
-    <p>
-      Here is the orientation week schedule as of now, we will try to update this to the best of our ability during
-      summer.
-    </p>
+    <p>Here is the orientation week schedule.</p>
     <Image class="centered-image" src={timetable} alt="timetable" />
   </div>
 
@@ -34,4 +31,10 @@ const description = 'The orientation week schedule for exchange students';
       height: auto;
     }
   </style>
+  <p>
+    More information about the programme organized by ELEC can be found in the: <a
+      href="https://events.aalto.fi/en/3X3IKxA7/orientation-for-exchange-students-spring-term-2027-4a3bQt880P/sessions?t=202701071400"
+      >ELEC orientation schedule</a
+    >
+  </p>
 </BaseLayout>

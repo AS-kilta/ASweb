@@ -1,22 +1,22 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
-import timetable from '@src/assets/images/EX_orientaatio.png';
+import timetable from '@src/assets/images/KV-TammiOrientation.png';
 
-const description = 'Orientaatioviikon aikataulu vaihto-opiskelijoille';
+const description = 'Orientaatioviikon aikataulu syksyn vaihto-opiskelijoille';
 ---
 
 <BaseLayout
-  title="Vaihto-opiskelijoiden orientaatioviikko"
+  title="Kevään vaihto-opiskelijoiden orientaatioviikko"
   description={description}
   lang="fi"
-  slug="/fuksis/orientationweek-ex"
+  slug="/fuksis/orientationweek-ex-spring"
 >
   <h2 id="orientaatioviikon-aikataulu"></h2>
 
   <div class="image-container">
     <p>Orientaatioviikko on hektistä aikaa, tekemistä on paljon!</p>
-    <p>Tässä orientaatioviikon aikataulu, päivittelemme tätä parhaamme mukaan kesän aikana.</p>
+    <p>Tässä orientaatioviikon aikataulu.</p>
     <Image class="centered-image" src={timetable} alt="timetable" />
   </div>
   <style>
@@ -29,4 +29,10 @@ const description = 'Orientaatioviikon aikataulu vaihto-opiskelijoille';
       height: auto;
     }
   </style>
+  <p>
+    Tarkempaa tietoa koulun järjestämästä ohjelmasta voi löytää <a
+      href="https://events.aalto.fi/en/3X3IKxA7/orientation-for-exchange-students-spring-term-2027-4a3bQt880P/sessions?t=202701071400"
+      >ELEC:in orientaatio-aikataulusta</a
+    >
+  </p>
 </BaseLayout>

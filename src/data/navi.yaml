@@ -76,18 +76,24 @@
       link:
         fi: '/fuksis/fuksiguide-mint'
         en: '/en/fuksis/fuksiguide-mint'
+    #- title:
+    #    fi: 'Maisterien Orientaatioviikko'
+    #    en: "Master's Orientation week"
+    #  link:
+    #    fi: '/fuksis/orientationweek-mint'
+    #    en: '/en/fuksis/orientationweek-mint'
+    #- title:
+    #   fi: 'Vaihtarien Orientaatioviikko'
+    #    en: 'Exchange Orientation week'
+    #  link:
+    #    fi: '/fuksis/orientationweek-ex'
+    #    en: '/en/fuksis/orientationweek-ex'
     - title:
-        fi: 'Maisterien Orientaatioviikko'
-        en: "Master's Orientation week"
+        fi: 'Kevään vaihtarien Orientaatioviikko'
+        en: 'Spring exchange Orientation week'
       link:
-        fi: '/fuksis/orientationweek-mint'
-        en: '/en/fuksis/orientationweek-mint'
-    - title:
-        fi: 'Vaihtarien Orientaatioviikko'
-        en: 'Exchange Orientation week'
-      link:
-        fi: '/fuksis/orientationweek-ex'
-        en: '/en/fuksis/orientationweek-ex'
+        fi: '/fuksis/orientationweek-ex-spring'
+        en: '/en/fuksis/orientationweek-ex-spring'
 - title:
     fi: 'Opinnot'
     en: 'Studies'
