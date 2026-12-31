@@ -1,10 +1,10 @@
 - title:
     fi: Puheenjohtaja
     en: Chairperson
-  name: Santeri Hildén
+  name: Joel Forsström
   email: puheenjohtaja@as.fi
-  phone: +358 504315265
-  telegram: SHilderi
+  phone: +358 417455475
+  telegram: joel_forsstrom
   description:
     fi: >-
       Johtaa hallitusta ja sitä kautta koko killan toimintaa.
@@ -16,13 +16,13 @@
       ultimately responsible for keeping the guild's activities on track.
       Contact the Chairman if your matter concerns the guild or if you don't
       know whom to contact.
-  picture: '@src/assets/officials/2026/Santeri_Hilden.avif'
+  picture: '@src/assets/officials/2026/Joel_Forsstrom.avif'
 - title:
     fi: Varapuheenjohtaja
     en: Vice Chairperson
-  name: Eeva Järvenpää
+  name: Kaisu Parviainen
   email: varapuheenjohtaja@as.fi
-  telegram: eewuli
+  telegram: kashjuu
   description:
     fi: >-
       Avustaa puheenjohtajaa ja hoitaa sihteerin tehtäviä. Vastaa pöytäkirjojen
@@ -32,14 +32,14 @@
       Works with the chairperson and acts as the secretary. The vice chairperson
       is responsible for writing the minutes of the board and guild meetings,
       looking after the archive and badges of honor.
-  picture: '@src/assets/officials/2026/Eeva_Jarvenpaa.avif'
+  picture: '@src/assets/officials/2026/KaisuParviainen.avif'
 - title:
     fi: Rahastonhoitaja
     en: Treasurer
-  name: Marie Heikkinen
+  name: Nicolas Bosnjak
   email: rahastonhoitaja@as.fi
-  phone: +358 403536370
-  telegram: maksuhairiot
+  phone: +358 401372308
+  telegram: Bosasto
   description:
     fi: >-
       Huolehtii killan raha-asioista, kuten laskujen maksamisesta ja
@@ -50,14 +50,14 @@
       The treasurer is responsible for taking care of the guild's finances, for
       instance, paying bills and bookkeeping. Contact the treasure in the
       financial matters.
-  picture: '@src/assets/officials/2026/Marie_Heikkinen.avif'
+  picture: '@src/assets/officials/2026/Nicolas_Bosnjak.avif'
 - title:
     fi: Yrityssuhdevastaava
     en: Head of Corporate Relations
-  name: Daniel Gorbatchev
+  name: Hannes Hokkanen
   email: yrityssuhdevastaava@as.fi
-  phone: +358 407770660
-  telegram: danikorpo
+  phone: +358 449820943
+  telegram: hannes_hokkanen
   description:
     fi: >-
       Vastaa killan suhteista yrityksiin ja excursioiden järjestämisestä.
@@ -71,13 +71,13 @@
       by collaborating with them. They also organize excursions, events and
       sponsorships. Contact the Head of Corporate Relations if your matter
       concerns corporate relations.
-  picture: '@src/assets/officials/2026/Daniel_Gorbatchev.avif'
+  picture: '@src/assets/officials/2025/hannes_hokkanen.avif'
 - title:
     fi: Viestintämestari
     en: Master of Communications
-  name: Joel Forsström
+  name: Jaakko Ojaniemi
   email: viestintamestari@as.fi
-  telegram: joel_forsstrom
+  telegram: jaakkoja
   description:
     fi: >-
       Vastaa jäsenistön tiedottamisesta lähettämällä tiedotteita ja
@@ -93,13 +93,13 @@
       addition to which they also send a weekly bulletin that explain what is
       happening and where. Contact the Master of Communication when you want to
       share information to the guild members.
-  picture: '@src/assets/officials/2026/Joel_Forsstrom.avif'
+  picture: '@src/assets/officials/2026/JaakkoOjaniemi.avif'
 - title:
     fi: Fuksikapteeni
     en: Fuksi Captain
-  name: Milja Jänis
+  name: Timi Lehtisyrjä
   email: fuksikapteeni@as.fi
-  telegram: kalavelho
+  telegram: timbuktus
   description:
     fi: >-
       Vastaa killan fuksikasvatuksesta ja -toiminnasta. Järjestää
@@ -110,13 +110,13 @@
       The Fuksi Captain is responsible for all fuksi wellbeing and fuksi events.
       They organize events for fuksis with other guild members, the University
       and other Fuksi Captains. Collaborates closely with the Tutor Coordinator.
-  picture: '@src/assets/officials/2026/Milja_Janis.avif'
+  picture: '@src/assets/officials/2026/TimiLehtisyrjä.avif'
 - title:
     fi: Fuksikapteeni
     en: Fuksi Captain
-  name: Elsa Kuntsi
+  name: Saimi Tuomi
   email: fuksikapteeni@as.fi
-  telegram: saippuamarja
+  telegram: tuomittu
   description:
     fi: >-
       Vastaa killan fuksikasvatuksesta ja -toiminnasta. Järjestää
@@ -127,13 +127,13 @@
       The Fuksi Captain is responsible for all fuksi wellbeing and fuksi events.
       They organize events for fuksis with other guild members, the University
       and other Fuksi Captains. Collaborates closely with the Tutor Coordinator.
-  picture: '@src/assets/officials/2026/Elsa_Kuntsi.avif'
+  picture: '@src/assets/officials/aebaej_placeholder.png'
 - title:
     fi: Master's and International Student Captain
     en: Master's and International Student Captain
-  name: Jere Hasu
+  name: Sofia Elomaa
   email: misc@as.fi
-  telegram: ASMISC
+  telegram: sofiaelomaa
   description:
     fi: >-
       Vastaa killan kansainvälisten ja maisteriopiskelijoiden fuksikasvatuksesta
@@ -145,13 +145,13 @@
       collaborate closely with the freshman captains and the tutor boss. Contact
       the MISC if you are confused international student or if your matter
       concerns international affairs.
-  picture: '@src/assets/officials/2026/Jere_Hasu.avif'
+  picture: '@src/assets/officials/2026/SofiaElomaa.avif'
 - title:
     fi: ISOpomo
     en: ISOboss
-  name: Nicolas Bosnjak
+  name: Joel Ventola
   email: isopomo@as.fi
-  telegram: Bosasto
+  telegram: jventola
   description:
     fi: >-
       Organisoi ISOhenkilöiden rekryämisen, koulutuksen ja yleisen toiminnan.
@@ -160,13 +160,13 @@
       The ISOboss is responsible of recruitment, preparation and general
       operation of tutors. They collaborate closely with the Fuksi Captains.
       Contact the ISOboss if your matter concerns tutors.
-  picture: '@src/assets/officials/2026/Nicolas_Bosnjak.avif'
+  picture: '@src/assets/officials/2026/JoelVentola.avif'
 - title:
     fi: Isäntä
     en: Host
-  name: Venla Mäkelä
+  name: Mikko Kujanpää
   email: ie@as.fi
-  telegram: venlamakela
+  telegram: mikkokuj
   description:
     fi: >-
       Järjestää yhdessä Emännän kanssa kiltalaisille mitä moninaisimpia
@@ -180,13 +180,13 @@
       members. Together with Hostess they lead the Entertainment Committee and
       work towards even better events. Contact the Host or the Hostess if your
       matter concerns a guild event.
-  picture: '@src/assets/officials/2026/Venla_Makela.avif'
+  picture: '@src/assets/officials/2026/MikkoKujanpaa.avif'
 - title:
     fi: Emäntä
     en: Hostess
-  name: Vilja Lohi
+  name: Oiva Haapaniemi
   email: ie@as.fi
-  telegram: lohiviljelma
+  telegram: Haapaniemi
   description:
     fi: >-
       Järjestää yhdessä Isännän kanssa kiltalaisille mitä moninaisimpia
@@ -200,13 +200,13 @@
       members. Together with Host they lead the Entertainment Committee and work
       towards even better events. Contact the Hostess or the Host if your matter
       concerns a guild event.
-  picture: '@src/assets/officials/2026/Vilja_Lohi.avif'
+  picture: '@src/assets/officials/2026/OivaHaapaniemi.avif'
 - title:
     fi: Opintomestari
     en: Master of Studies
-  name: Anastasia Parfenova
+  name: Enni Nykänen
   email: opintomestari@as.fi
-  telegram: ansqu3
+  telegram: nykanenenni
   description:
     fi: >-
       Ylläpitää yhteyttä koulun henkilökuntaan, pitää itsensä tietoisena
@@ -220,14 +220,13 @@
       and represent students in the meetings of the university's governing body.
       Contact the Master of Studies if your matter has to do with your studies
       or school in general.
-  picture: '@src/assets/officials/2026/Anastasia_Parfenova.avif'
+  picture: '@src/assets/officials/aebaej_placeholder.png'
 - title:
     fi: Kulttuurimestari
     en: Master of Culture
-  name: Lauri Tuominen
+  name: Eino Aro
   email: kulttuurimestari@as.fi
-  phone: +358 447455535
-  telegram: retkimestari
+  telegram: EinoAro1
   description:
     fi: >-
       Pitää yllä killan vanhoja ulkosuhteita sekä luo uusia. Johtaa
@@ -241,4 +240,4 @@
       and Sports Committee, organise various happenings, cultural excursions and
       events to test different sports. Contact the Master of Culture if your
       matter concerns culture in any way.
-  picture: '@src/assets/officials/2026/Lauri_Tuominen.avif'
+  picture: '@src/assets/officials/aebaej_placeholder.png'

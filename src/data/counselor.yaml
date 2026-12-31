@@ -1,34 +1,18 @@
 - title:
     fi: 'Häirintäyhdyshenkilö'
     en: 'Confidential Counselor'
-  name: 'Saara Miettinen'
-  email: 'saara.miettinen@as.fi'
-  telegram: 'Saaratoniini'
-  picture: '@src/assets/officials/2025/saara_miettinen.avif'
+  name: 'Venla Mäkelä'
+  email: 'venla.makela@as.fi'
+  telegram: 'venlamakela'
+  picture: '@src/assets/officials/2026/Venla_Makela.avif'
 
 - title:
     fi: 'Häirintäyhdyshenkilö'
     en: 'Confidential Counselor'
-  name: 'Pyry Kiviluoma'
-  email: 'pyry.kiviluoma@as.fi'
-  telegram: 'pyrykiviluoma'
-  picture: '@src/assets/officials/2025/pyry_kiviluoma.avif'
-
-- title:
-    fi: 'Häirintäyhdyshenkilö'
-    en: 'Confidential Counselor'
-  name: 'Joel Ventola'
-  email: 'joel.ventola@as.fi'
-  telegram: 'jventola'
-  picture: '@src/assets/officials/2026/JoelVentola.avif'
-
-- title:
-    fi: 'Häirintäyhdyshenkilö'
-    en: 'Confidential Counselor'
-  name: 'Sonja Annala'
-  email: 'sonja.annala@as.fi'
-  telegram: 'SoiQ3'
-  picture: '@src/assets/officials/2026/SonjaAnnala.avif'
+  name: 'Hannes Hokkanen'
+  email: 'hannes.hokkanen@as.fi'
+  telegram: 'hannes_hokkanen'
+  picture: '@src/assets/officials/2025/hannes_hokkanen.avif'
 
 - title:
     fi: 'Häirintäyhdyshenkilö'
@@ -41,15 +25,31 @@
 - title:
     fi: 'Häirintäyhdyshenkilö'
     en: 'Confidential Counselor'
-  name: 'Jenny Ruokolainen'
-  email: 'jenny.ruokolainen@as.fi'
-  telegram: 'jequilaaa'
-  picture: '@src/assets/officials/2025/jenny_ruokolainen.avif'
+  name: 'Nimród Pocsveiler'
+  email: 'nimrod.pocsveiler@as.fi'
+  telegram: 'MISCapiten'
+  picture: '@src/assets/officials/2026/NimrodPocsveiler.avif'
+
+- title:
+    fi: 'Häirintäyhdyshenkilö'
+    en: 'Confidential Counselor'
+  name: 'Eleonora Byckling'
+  email: 'eleonora.byckling@as.fi'
+  telegram: 'kalmainen'
+  picture: '@src/assets/officials/aebaej_placeholder.png'
+
+- title:
+    fi: 'Häirintäyhdyshenkilö'
+    en: 'Confidential Counselor'
+  name: 'Karoliina Koivu'
+  email: 'karoliina.koivu@as.fi'
+  telegram: 'karokoivu'
+  picture: '@src/assets/officials/2026/KaroliinaKoivu.avif'
 
 - title:
     fi: 'Vastuuhäirintäyhdyshenkilö'
     en: 'Responsible Confidential Counselor'
-  name: 'Venla Mäkelä'
-  email: 'venla.makela@as.fi'
-  telegram: 'venlamakela'
-  picture: '@src/assets/officials/2026/Venla_Makela.avif'
+  name: 'Saara Miettinen'
+  email: 'saara.miettinen@as.fi'
+  telegram: 'Saaratoniini'
+  picture: '@src/assets/officials/2025/saara_miettinen.avif'
